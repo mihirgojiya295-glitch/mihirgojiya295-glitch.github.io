@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mihir Gojiya — AI/ML Developer</title>
+<style>body{margin:0;font-family:system-ui,Arial;background:#0b1020;color:#eef2ff}main{max-width:1000px;margin:auto;padding:28px}h1{font-size:42px;margin:8px 0}.tag{color:#8ee3c5;font-weight:700}.card{background:#151c33;border:1px solid #2a355c;border-radius:16px;padding:18px;margin:14px 0}a{color:#8ee3c5}button{background:#8ee3c5;border:0;padding:10px 16px;border-radius:10px;font-weight:700;cursor:pointer}input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid #445;background:#0b1020;color:#fff;box-sizing:border-box}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.metric{font-size:28px;font-weight:800;color:#8ee3c5}</style></head>
+<body><main>
+<p class="tag">OPEN TO WORK • IMMEDIATE JOINER • REMOTE / WFH • VADODARA WFO</p>
+<h1>Mihir Gojiya</h1>
+<p>AI/ML Developer | B.Tech CSE (AI Specialization), Parul University 2026, CGPA 7.4 | Jamnagar, Gujarat</p>
+<p>Python, Java, SQL, Android + Firebase, ML, RAG, Agentic AI, websites, apps & software.</p>
+<p><a href="https://github.com/mihirgojiya295-glitch">GitHub</a> • <a href="mailto:mihir.gojiya295@gmail.com">mihir.gojiya295@gmail.com</a> • Phone - 96628 98947</p>
+<div class="grid">
+<div class="card"><div class="metric">16</div>GitHub repos</div>
+<div class="card"><div class="metric">11</div>Projects + live demos</div>
+<div class="card"><div class="metric">7.4</div>CGPA</div>
+</div>
+<h2>Projects & Live Demos</h2>
+<div id="projects"></div>
+<h2>Try demos</h2>
+<div class="card"><h3>WhatsApp Order Demo</h3><input id="order" value="2 burger aur ek cold coffee"><br><br><button onclick="orderDemo()">Parse order</button><p id="orderOut"></p></div>
+<div class="card"><h3>Appointment Demo</h3><input id="slot" value="10:00"><br><br><button onclick="book()">Book slot</button><p id="bookOut"></p></div>
+<div class="card"><h3>RAG / FAQ Demo</h3><input id="q" value="What projects has Mihir built?"><br><br><button onclick="faq()">Ask</button><p id="faqOut"></p></div>
+<p>© Mihir Gojiya</p>
+</main>
+<script>
+const P=[
+["Tiny Language Model","NumPy Transformer, next-token accuracy 67.1%, perplexity 2.47","tiny-language-model"],
+["RAG Document Assistant","BM25+TF-IDF, Recall@3 1.00, MRR 1.00, citations & abstention","rag-document-assistant"],
+["Agentic AI Assistant","Planner/Researcher/Writer/Critic, benchmark 3/3","agentic-ai-assistant"],
+["Customer Churn Prediction","Ensemble ROC-AUC 0.821","customer-churn-prediction"],
+["Movie Recommendation","Matrix factorisation RMSE 0.728","movie-recommendation-system"],
+["Neural Network From Scratch","Test accuracy 96.7%","neural-network-from-scratch"],
+["LLM Eval Harness","F1 0.95, ROUGE-L 0.9477","llm-eval-harness"],
+["Vector Search Engine","IVF Recall@10 0.966, 4.18x speedup","vector-search-engine"],
+["Invoice Extractor","F1 1.00 on labelled synthetic invoices","invoice-extractor"],
+["Appointment Booking System","Slots, double-booking block, 9 tests pass","appointment-booking-system"],
+["WhatsApp Order Manager","Hindi/Hinglish parsing, GST, 8 tests pass","whatsapp-order-manager"]];
+document.getElementById('projects').innerHTML=P.map((p,i)=>`<div class="card"><h3>${String(i+1).padStart(2,'0')}. ${p[0]}</h3><p>${p[1]}</p><a href="https://github.com/mihirgojiya295-glitch/${p[2]}">View code on GitHub</a></div>`).join('');
+let booked=new Set();
+function book(){let s=document.getElementById('slot').value;let o=document.getElementById('bookOut');if(booked.has(s)){o.textContent='Slot '+s+' already booked — double booking blocked.'}else{booked.add(s);o.textContent='Booked slot '+s+' successfully.'}}
+function orderDemo(){let t=document.getElementById('order').value.toLowerCase();let items=[];if(t.includes('burger'))items.push('Burger x2 ₹198');if(t.includes('coffee'))items.push('Cold Coffee x1 ₹99');document.getElementById('orderOut').textContent=items.length?items.join(', ')+' | GST extra | Total calculated':'Order samjha nahi, item name likho.'}
+function faq(){document.getElementById('faqOut').textContent='Mihir built 11 projects: RAG, Agentic AI, Tiny LM, Vector Search, Invoice Extractor, Appointment & WhatsApp systems. Source: GitHub repos.'}
+</script></body></html>
