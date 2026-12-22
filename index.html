@@ -5,14 +5,15 @@
 <p class="tag">OPEN TO WORK • IMMEDIATE JOINER • REMOTE / WFH • VADODARA WFO</p>
 <h1>Mihir Gojiya</h1>
 <p>AI/ML Developer | B.Tech CSE (AI Specialization), Parul University 2026, CGPA 7.4 | Jamnagar, Gujarat</p>
-<p>Python, Java, SQL, Android + Firebase, ML, RAG, Agentic AI, websites, apps & software.</p>
+<p>Python, Java, SQL, Android + Firebase, ML, RAG, Agentic AI, websites, apps, software & n8n automation.</p>
 <p><a href="https://github.com/mihirgojiya295-glitch">GitHub</a> • <a href="mailto:mihir.gojiya295@gmail.com">mihir.gojiya295@gmail.com</a> • Phone - 96628 98947</p>
 <div class="grid">
-<div class="card"><div class="metric">16</div>GitHub repos</div>
-<div class="card"><div class="metric">11</div>Projects + live demos</div>
+<div class="card"><div class="metric">17</div>GitHub repos</div>
+<div class="card"><div class="metric">12</div>Projects</div>
+<div class="card"><div class="metric">3</div>Live demos</div>
 <div class="card"><div class="metric">7.4</div>CGPA</div>
 </div>
-<h2>Projects & Live Demos</h2>
+<h2>Projects (12) & Live Demos (3)</h2>
 <div id="projects"></div>
 <h2>Try demos</h2>
 <div class="card"><h3>WhatsApp Order Demo</h3><input id="order" value="2 burger aur ek cold coffee"><br><br><button onclick="orderDemo()">Parse order</button><p id="orderOut"></p></div>
@@ -32,10 +33,11 @@ const P=[
 ["Vector Search Engine","IVF Recall@10 0.966, 4.18x speedup","vector-search-engine"],
 ["Invoice Extractor","F1 1.00 on labelled synthetic invoices","invoice-extractor"],
 ["Appointment Booking System","Slots, double-booking block, 9 tests pass","appointment-booking-system"],
-["WhatsApp Order Manager","Hindi/Hinglish parsing, GST, 8 tests pass","whatsapp-order-manager"]];
+["WhatsApp Order Manager","Hindi/Hinglish parsing, GST, 8 tests pass","whatsapp-order-manager"],
+["n8n Automation Workflows","AI job tracker, follow-up automation, reply classifier, invoice GST check, daily digest — 5 import-ready workflows, 4 tests pass","n8n-automation-workflows"]];
 document.getElementById('projects').innerHTML=P.map((p,i)=>`<div class="card"><h3>${String(i+1).padStart(2,'0')}. ${p[0]}</h3><p>${p[1]}</p><a href="https://github.com/mihirgojiya295-glitch/${p[2]}">View code on GitHub</a></div>`).join('');
 let booked=new Set();
 function book(){let s=document.getElementById('slot').value;let o=document.getElementById('bookOut');if(booked.has(s)){o.textContent='Slot '+s+' already booked — double booking blocked.'}else{booked.add(s);o.textContent='Booked slot '+s+' successfully.'}}
 function orderDemo(){let t=document.getElementById('order').value.toLowerCase();let items=[];if(t.includes('burger'))items.push('Burger x2 ₹198');if(t.includes('coffee'))items.push('Cold Coffee x1 ₹99');document.getElementById('orderOut').textContent=items.length?items.join(', ')+' | GST extra | Total calculated':'Order samjha nahi, item name likho.'}
-function faq(){document.getElementById('faqOut').textContent='Mihir built 11 projects: RAG, Agentic AI, Tiny LM, Vector Search, Invoice Extractor, Appointment & WhatsApp systems. Source: GitHub repos.'}
+function faq(){document.getElementById('faqOut').textContent='Mihir built 12 projects: RAG, Agentic AI, Tiny LM, Vector Search, Invoice Extractor, Appointment, WhatsApp & n8n automation workflows. Source: GitHub repos.'}
 </script></body></html>
